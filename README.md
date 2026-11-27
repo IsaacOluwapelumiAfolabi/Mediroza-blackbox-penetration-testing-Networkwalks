@@ -174,7 +174,7 @@ should be included in this repository.
 
 Original patient reports, employee personal information,
 database backups, recovered passwords and sensitive
-technical evidence are excluded.
+technical evidence have been redacted.
 
 ## 📄 Penetration Testing Report
 
