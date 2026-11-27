@@ -28,7 +28,7 @@ and document appropriate remediation recommendations.
 | Author | Isaac Afolabi |
 | Program | Cybersecurity and Ethical Hacking |
 | Organization | Networkwalks |
-| Batch | B083 |
+| Batch | B084 |
 | Week | 04 – Final Project |
 | Assessment | Black-box Penetration Testing |
 | Client | Mediroza General Hospital |
