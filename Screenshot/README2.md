@@ -54,11 +54,11 @@ I performed reconnaissance, directory enumeration and authentication security te
 
 **Figure 1: Robots Response**
 
-![Figure 1](evidence/01-reconnaissance/01-robots-response.jpg)
+![Figure 1](01-robots-response.jpg)
 
 **Figure 2: Directory Listing**
 
-![Figure 2](evidence/01-reconnaissance/02-directory-listing.jpg)
+![Figure 2](02-directory-listing.jpg)
 
 ### Milestone 2 — Data Extraction
 
@@ -68,23 +68,23 @@ I assessed the password protection of the three encrypted documents. All three p
 
 **Figure 3: Patient Report 1**
 
-![Figure 3](evidence/02-initial-access/03-patient-report-1.jpg)
+![Figure 3](03-patient-report-1.jpg)
 
 **Figure 4: Patient Report 2**
 
-![Figure 4](evidence/02-initial-access/04-patient-report-2.jpg)
+![Figure 4](04-patient-report-2.jpg)
 
 **Figure 5: Patient Report 3**
 
-![Figure 5](evidence/02-initial-access/05-patient-report-3.jpg)
+![Figure 5](05-patient-report-3.jpg)
 
 **Figure 6: Password Recovery 2**
 
-![Figure 6](evidence/03-data-extraction/06-password-recovery-2.jpg)
+![Figure 6](06-password-recovery-2.jpg)
 
 **Figure 7: Password Recovery 3**
 
-![Figure 7](evidence/03-data-extraction/07-password-recovery-3.jpg)
+![Figure 7](07-password-recovery-3.jpg)
 
 ### Milestone 3 — Database Exposure
 
@@ -94,35 +94,35 @@ Additional reconnaissance and metadata analysis revealed an exposed database bac
 
 **Figure 8: Pdf Metadata**
 
-![Figure 8](evidence/04-database-exposure/08-pdf-metadata.jpg)
+![Figure 8](08-pdf-metadata.jpg)
 
 **Figure 9: Database Summary**
 
-![Figure 9](evidence/04-database-exposure/09-database-summary.jpg)
+![Figure 9](09-database-summary.jpg)
 
 **Figure 10: Staff Summary 1**
 
-![Figure 10](evidence/04-database-exposure/10-staff-summary-1.jpg)
+![Figure 10](10-staff-summary-1.jpg)
 
 **Figure 11: Staff Summary 2**
 
-![Figure 11](evidence/04-database-exposure/11-staff-summary-2.jpg)
+![Figure 11](11-staff-summary-2.jpg)
 
 **Figure 12: Shareholder Summary**
 
-![Figure 12](evidence/04-database-exposure/12-shareholder-summary.jpg)
+![Figure 12](12-shareholder-summary.jpg)
 
 **Figure 13: Staff Schema**
 
-![Figure 13](evidence/04-database-exposure/13-staff-schema.jpg)
+![Figure 13](13-staff-schema.jpg)
 
 **Figure 14: Shareholder Schema**
 
-![Figure 14](evidence/04-database-exposure/14-shareholder-schema.jpg)
+![Figure 14](14-shareholder-schema.jpg)
 
 **Figure 15: Staff Insert Evidence**
 
-![Figure 15](evidence/04-database-exposure/15-staff-insert-evidence.jpg)
+![Figure 15](15-staff-insert-evidence.jpg)
 
 ### Milestone 4 — Penetration Testing Report
 
